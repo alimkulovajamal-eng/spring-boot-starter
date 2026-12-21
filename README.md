@@ -1,2 +1,9 @@
-# spring-boot-starter
-Spring Boot starter template with REST API and JPA
+# Spring Boot Starter Template
+
+A modern Spring Boot starter with REST API and JPA.
+
+## Getting Started
+
+```bash
+./mvnw spring-boot:run
+```
